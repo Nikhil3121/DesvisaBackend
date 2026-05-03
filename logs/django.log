@@ -1,0 +1,502 @@
+INFO 2026-04-29 21:51:57,509 autoreload 10556 27124 Watching for file changes with StatReloader
+INFO 2026-04-29 21:53:15,442 autoreload 10556 27124 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\accounts\models.py changed, reloading.
+INFO 2026-04-29 21:53:17,463 autoreload 20536 5216 Watching for file changes with StatReloader
+INFO 2026-04-29 21:54:09,152 autoreload 26152 20460 Watching for file changes with StatReloader
+INFO 2026-04-29 21:58:32,598 autoreload 21660 13716 Watching for file changes with StatReloader
+INFO 2026-04-29 21:58:42,123 log 21660 14996 "GET / HTTP/1.1" 200 12068
+WARNING 2026-04-29 21:58:42,869 log 21660 14996 Not Found: /favicon.ico
+WARNING 2026-04-29 21:58:42,869 log 21660 14996 "GET /favicon.ico HTTP/1.1" 404 2218
+INFO 2026-04-29 21:58:53,493 log 21660 14996 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-04-29 21:58:53,796 log 21660 14996 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4077
+INFO 2026-04-29 21:58:54,108 log 21660 7640 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2026-04-29 21:58:54,121 log 21660 11528 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+INFO 2026-04-29 21:58:54,127 log 21660 14996 "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+INFO 2026-04-29 21:58:54,141 log 21660 28116 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16273
+INFO 2026-04-29 21:58:54,152 log 21660 27220 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2026-04-29 21:58:54,159 log 21660 29328 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2026-04-29 21:58:54,184 log 21660 27220 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-04-29 21:59:07,067 log 21660 27220 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4244
+INFO 2026-04-29 21:59:22,486 log 21660 27220 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4244
+INFO 2026-04-29 22:00:02,996 log 21660 27220 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-04-29 22:00:03,081 log 21660 27220 "GET /admin/ HTTP/1.1" 200 6570
+INFO 2026-04-29 22:00:03,112 log 21660 27220 "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2026-04-29 22:00:03,151 log 21660 27220 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2026-04-29 22:00:03,152 log 21660 29328 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2026-04-29 22:00:57,338 autoreload 21660 13716 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\accounts\admin.py changed, reloading.
+INFO 2026-04-29 22:00:58,180 autoreload 26160 27680 Watching for file changes with StatReloader
+INFO 2026-04-29 22:01:06,162 autoreload 26160 27680 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\services\admin.py changed, reloading.
+INFO 2026-04-29 22:01:07,012 autoreload 17284 11496 Watching for file changes with StatReloader
+INFO 2026-04-29 22:01:11,661 autoreload 17284 11496 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\leads\admin.py changed, reloading.
+INFO 2026-04-29 22:01:12,447 autoreload 4148 13304 Watching for file changes with StatReloader
+INFO 2026-04-29 22:01:24,831 log 4148 28092 "GET /admin/ HTTP/1.1" 200 9765
+INFO 2026-04-29 22:01:31,347 log 4148 28092 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+INFO 2026-04-29 22:01:31,375 log 4148 28092 "GET /static/admin/css/forms.css HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,384 log 4148 28068 "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,384 log 4148 20880 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,385 log 4148 21284 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,387 log 4148 28092 "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,386 log 4148 12516 "GET /static/admin/js/core.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,389 log 4148 28068 "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,390 log 4148 20880 "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,391 log 4148 21284 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,392 log 4148 12516 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,406 log 4148 12516 "GET /static/admin/css/widgets.css HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,411 log 4148 12516 "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+INFO 2026-04-29 22:01:31,423 log 4148 19032 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-29 22:02:36,602 log 4148 19032 "POST /admin/services/service/add/ HTTP/1.1" 200 18441
+INFO 2026-04-29 22:02:36,641 log 4148 19032 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-29 22:03:25,223 log 4148 19032 "POST /admin/services/service/add/ HTTP/1.1" 302 0
+INFO 2026-04-29 22:03:25,256 log 4148 19032 "GET /admin/services/service/add/ HTTP/1.1" 200 18346
+INFO 2026-04-29 22:03:25,288 log 4148 19032 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-29 22:03:25,476 log 4148 19032 "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
+INFO 2026-04-29 22:07:08,670 autoreload 4148 13304 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\urls.py changed, reloading.
+INFO 2026-04-29 22:07:09,864 autoreload 16728 20516 Watching for file changes with StatReloader
+INFO 2026-04-29 22:07:12,406 autoreload 16728 20516 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\accounts\views.py changed, reloading.
+INFO 2026-04-29 22:07:13,168 autoreload 27440 11300 Watching for file changes with StatReloader
+INFO 2026-04-29 22:07:18,663 autoreload 27440 11300 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\accounts\serializers.py changed, reloading.
+INFO 2026-04-29 22:07:19,527 autoreload 20496 23872 Watching for file changes with StatReloader
+INFO 2026-04-29 22:07:24,084 autoreload 20496 23872 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\accounts\serializers.py changed, reloading.
+INFO 2026-04-29 22:07:24,756 autoreload 28268 16932 Watching for file changes with StatReloader
+INFO 2026-04-29 22:07:28,127 autoreload 28268 16932 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\accounts\serializers.py changed, reloading.
+INFO 2026-04-29 22:07:28,898 autoreload 21484 18312 Watching for file changes with StatReloader
+INFO 2026-04-29 22:07:48,221 log 21484 18988 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+INFO 2026-04-29 22:07:48,258 log 21484 18988 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-29 22:08:43,681 autoreload 29560 10512 Watching for file changes with StatReloader
+INFO 2026-04-29 22:08:49,461 log 29560 10708 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+INFO 2026-04-29 22:08:49,496 log 29560 10708 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2026-04-29 22:10:53,929 log 29560 10708 Not Found: /
+WARNING 2026-04-29 22:10:53,932 log 29560 10708 "GET / HTTP/1.1" 404 2628
+INFO 2026-04-29 22:10:58,690 log 29560 10708 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+WARNING 2026-04-29 22:12:41,267 log 29560 10708 Unauthorized: /api/leads/
+WARNING 2026-04-29 22:12:41,269 log 29560 10708 "GET /api/leads/ HTTP/1.1" 401 11464
+INFO 2026-04-29 22:12:41,324 log 29560 13828 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 304 0
+INFO 2026-04-29 22:12:41,325 log 29560 10408 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 304 0
+INFO 2026-04-29 22:12:41,324 log 29560 28536 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 304 0
+INFO 2026-04-29 22:12:41,325 log 29560 22116 "GET /static/rest_framework/css/default.css HTTP/1.1" 304 0
+INFO 2026-04-29 22:12:41,735 log 29560 13828 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-04-29 22:12:41,736 log 29560 22116 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-04-29 22:12:41,745 log 29560 22116 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2026-04-29 22:12:41,746 log 29560 28960 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-04-29 22:12:41,764 log 29560 13828 "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-04-29 22:12:41,789 log 29560 28536 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-04-29 22:12:41,798 log 29560 10408 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-04-29 22:12:41,836 log 29560 10708 "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+WARNING 2026-04-29 22:12:58,645 log 29560 10708 Not Found: /api/auth/register/
+WARNING 2026-04-29 22:12:58,646 log 29560 10708 "GET /api/auth/register/ HTTP/1.1" 404 6314
+INFO 2026-04-29 22:13:35,567 autoreload 29560 10512 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\accounts\urls.py changed, reloading.
+INFO 2026-04-29 22:13:36,637 autoreload 21072 24276 Watching for file changes with StatReloader
+INFO 2026-04-29 22:38:58,221 log 21072 30148 "POST /admin/services/service/add/ HTTP/1.1" 302 0
+INFO 2026-04-29 22:38:58,541 log 21072 30148 "GET /admin/services/service/add/ HTTP/1.1" 200 18342
+INFO 2026-04-29 22:38:58,599 log 21072 30148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-29 22:38:58,900 log 21072 30148 "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 200 558
+WARNING 2026-04-29 22:43:40,028 log 21072 30148 Unauthorized: /api/leads/
+WARNING 2026-04-29 22:43:40,029 log 21072 30148 "GET /api/leads/ HTTP/1.1" 401 11464
+WARNING 2026-04-29 22:51:58,104 log 21072 11716 Bad Request: /api/leads/
+WARNING 2026-04-29 22:51:58,105 log 21072 11716 "POST /api/leads/ HTTP/1.1" 400 13337
+WARNING 2026-04-29 22:52:00,997 log 21072 11716 Bad Request: /api/leads/
+WARNING 2026-04-29 22:52:00,998 log 21072 11716 "POST /api/leads/ HTTP/1.1" 400 13337
+WARNING 2026-04-29 22:52:02,895 log 21072 11716 Unauthorized: /api/leads/
+WARNING 2026-04-29 22:52:02,896 log 21072 11716 "GET /api/leads/ HTTP/1.1" 401 11464
+WARNING 2026-04-29 22:52:05,217 log 21072 11716 Unauthorized: /api/leads/
+WARNING 2026-04-29 22:52:05,220 log 21072 11716 "GET /api/leads/?format=json HTTP/1.1" 401 58
+WARNING 2026-04-29 22:52:11,282 log 21072 11716 Unauthorized: /api/leads/
+WARNING 2026-04-29 22:52:11,283 log 21072 11716 "GET /api/leads/ HTTP/1.1" 401 11464
+WARNING 2026-04-29 22:52:14,195 log 21072 11716 Unauthorized: /api/leads/
+WARNING 2026-04-29 22:52:14,197 log 21072 11716 "GET /api/leads/ HTTP/1.1" 401 11464
+INFO 2026-04-30 10:48:53,846 autoreload 1868 13740 Watching for file changes with StatReloader
+WARNING 2026-04-30 10:49:11,814 log 1868 18084 Unauthorized: /api/leads/
+WARNING 2026-04-30 10:49:11,816 log 1868 18084 "GET /api/leads/ HTTP/1.1" 401 11464
+INFO 2026-04-30 10:49:14,850 log 1868 18084 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+INFO 2026-04-30 10:49:15,182 log 1868 18084 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2026-04-30 10:49:16,712 log 1868 18084 Not Found: /favicon.ico
+WARNING 2026-04-30 10:49:16,713 log 1868 18084 "GET /favicon.ico HTTP/1.1" 404 2679
+WARNING 2026-04-30 10:49:19,502 log 1868 18084 Method Not Allowed: /api/auth/register/
+WARNING 2026-04-30 10:49:19,503 log 1868 18084 "GET /api/auth/register/ HTTP/1.1" 405 6595
+INFO 2026-04-30 10:53:46,256 log 1868 7276 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+WARNING 2026-04-30 10:53:48,482 log 1868 7276 Not Found: /favicon.ico
+WARNING 2026-04-30 10:53:48,484 log 1868 7276 "GET /favicon.ico HTTP/1.1" 404 2679
+INFO 2026-04-30 11:03:55,851 log 1868 24228 "POST /admin/services/service/add/ HTTP/1.1" 200 18497
+INFO 2026-04-30 11:03:55,949 log 1868 24228 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-30 11:04:31,009 log 1868 24228 "POST /admin/services/service/add/ HTTP/1.1" 200 18762
+INFO 2026-04-30 11:04:31,064 log 1868 24228 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-30 11:05:09,673 log 1868 24228 "POST /admin/services/service/add/ HTTP/1.1" 302 0
+INFO 2026-04-30 11:05:09,745 log 1868 24228 "GET /admin/services/service/add/ HTTP/1.1" 200 18339
+INFO 2026-04-30 11:05:09,795 log 1868 24228 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-30 11:17:40,535 log 1868 1720 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:17:40,550 log 1868 1720 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:17:40,557 log 1868 1720 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:17:40,566 log 1868 1720 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:17:54,758 basehttp 1868 1720 - Broken pipe from ('127.0.0.1', 50065)
+INFO 2026-04-30 11:18:17,637 log 1868 24596 "GET /admin/services/service/3/change/ HTTP/1.1" 200 21395
+INFO 2026-04-30 11:18:17,675 log 1868 24596 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-30 11:18:17,973 log 1868 24596 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2026-04-30 11:18:24,171 log 1868 24596 "POST /admin/services/service/3/change/ HTTP/1.1" 302 0
+INFO 2026-04-30 11:18:24,219 log 1868 24596 "GET /admin/services/service/add/ HTTP/1.1" 200 18341
+INFO 2026-04-30 11:18:24,264 log 1868 24596 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-04-30 11:18:36,082 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:18:36,151 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:18:38,378 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:18:38,412 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:19:56,557 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:19:56,571 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:19:56,581 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:19:56,632 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:20:05,494 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:20:05,507 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:20:45,506 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:20:45,520 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:01,486 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:01,497 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:05,497 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:05,507 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:12,503 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:12,518 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:20,486 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:20,498 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:21,490 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:21,502 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:27,491 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:27,502 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:49,494 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:49,507 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:50,492 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:21:50,504 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:08,501 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:08,527 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:14,491 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:14,504 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:23,491 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:23,504 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:26,495 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:22:26,507 log 1868 16712 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:49:03,409 autoreload 25524 10072 Watching for file changes with StatReloader
+INFO 2026-04-30 11:50:26,041 autoreload 25524 10072 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 11:50:27,014 autoreload 12580 19392 Watching for file changes with StatReloader
+INFO 2026-04-30 11:51:32,199 log 12580 24328 "GET /admin/services/service/3/change/ HTTP/1.1" 200 21395
+INFO 2026-04-30 11:51:34,922 log 12580 24328 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+INFO 2026-04-30 11:51:38,069 log 12580 24328 "GET /admin/services/service/add/ HTTP/1.1" 200 18100
+INFO 2026-04-30 11:51:40,085 log 12580 24328 "GET /admin/ HTTP/1.1" 200 11213
+INFO 2026-04-30 11:51:40,115 log 12580 24328 "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2026-04-30 11:51:40,157 log 12580 24328 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2026-04-30 11:51:51,901 log 12580 21720 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:51:51,911 log 12580 21720 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:57:27,504 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:57:27,516 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 11:57:33,155 log 12580 21112 "OPTIONS /api/payments/create-order/ HTTP/1.1" 200 0
+ERROR 2026-04-30 11:57:33,164 log 12580 21112 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 11:57:33,165 log 12580 21112 "POST /api/payments/create-order/ HTTP/1.1" 500 18
+ERROR 2026-04-30 11:59:40,051 log 12580 21112 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 11:59:40,052 log 12580 21112 "POST /api/payments/create-order/ HTTP/1.1" 500 18
+ERROR 2026-04-30 12:00:59,124 log 12580 21112 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 12:00:59,125 log 12580 21112 "POST /api/payments/create-order/ HTTP/1.1" 500 18
+INFO 2026-04-30 12:05:14,507 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:05:14,521 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:09:17,527 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:09:17,562 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:11:48,230 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:11:48,238 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:11:48,290 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:11:48,298 log 12580 21112 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:21:11,055 log 12580 19876 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:21:11,062 log 12580 19876 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:21:18,934 log 12580 19876 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:21:18,941 log 12580 19876 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:24:57,052 log 12580 18748 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:24:57,062 log 12580 18748 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:37:55,924 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:37:55,934 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:38:24,657 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:38:24,672 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:41:46,686 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:41:46,725 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:43:25,803 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:43:25,814 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:44:30,059 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:44:30,075 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:44:37,042 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:44:37,056 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:01,588 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:01,606 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:06,408 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:06,422 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:19,224 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:19,242 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:23,321 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:46:23,356 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:49:20,016 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:49:20,044 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:49:34,377 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 12:49:34,420 log 12580 22412 "GET /api/services/ HTTP/1.1" 200 1913
+ERROR 2026-04-30 12:49:38,286 log 12580 22412 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 12:49:38,291 log 12580 22412 "POST /api/payments/create-order/ HTTP/1.1" 500 18
+INFO 2026-04-30 12:54:56,630 autoreload 12580 19392 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+INFO 2026-04-30 12:54:58,834 autoreload 4260 7520 Watching for file changes with StatReloader
+INFO 2026-04-30 13:02:23,097 autoreload 4260 7520 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+INFO 2026-04-30 13:02:24,174 autoreload 25272 20588 Watching for file changes with StatReloader
+INFO 2026-04-30 13:02:36,674 autoreload 25272 20588 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+INFO 2026-04-30 13:02:37,526 autoreload 14680 2060 Watching for file changes with StatReloader
+WARNING 2026-04-30 13:03:13,407 log 14680 14848 Not Found: /
+WARNING 2026-04-30 13:03:13,411 log 14680 14848 "GET / HTTP/1.1" 404 2784
+WARNING 2026-04-30 13:03:13,708 log 14680 14848 Not Found: /
+WARNING 2026-04-30 13:03:13,709 log 14680 14848 "GET / HTTP/1.1" 404 2784
+INFO 2026-04-30 13:08:55,248 autoreload 14680 2060 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 13:08:56,255 autoreload 16740 14880 Watching for file changes with StatReloader
+INFO 2026-04-30 13:09:54,952 autoreload 16740 14880 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 13:09:55,849 autoreload 29336 23376 Watching for file changes with StatReloader
+INFO 2026-04-30 13:10:11,473 autoreload 29336 23376 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 13:10:12,431 autoreload 24452 26104 Watching for file changes with StatReloader
+INFO 2026-04-30 13:10:32,491 autoreload 24452 26104 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 13:10:33,593 autoreload 28256 23976 Watching for file changes with StatReloader
+INFO 2026-04-30 13:10:39,599 autoreload 28256 23976 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 13:10:40,578 autoreload 12836 30516 Watching for file changes with StatReloader
+INFO 2026-04-30 13:13:34,424 autoreload 12836 30516 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 13:13:35,301 autoreload 28504 9484 Watching for file changes with StatReloader
+INFO 2026-04-30 13:15:11,804 autoreload 28504 9484 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 13:15:12,903 autoreload 16544 22612 Watching for file changes with StatReloader
+INFO 2026-04-30 13:15:24,931 autoreload 1720 22464 Watching for file changes with StatReloader
+WARNING 2026-04-30 13:16:37,965 log 1720 4928 Not Found: /
+WARNING 2026-04-30 13:16:37,967 log 1720 4928 "GET / HTTP/1.1" 404 2784
+WARNING 2026-04-30 13:16:38,533 log 1720 4928 Not Found: /
+WARNING 2026-04-30 13:16:38,535 log 1720 4928 "GET / HTTP/1.1" 404 2784
+INFO 2026-04-30 13:18:53,407 autoreload 1720 22464 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\urls.py changed, reloading.
+INFO 2026-04-30 13:18:54,248 autoreload 20156 10912 Watching for file changes with StatReloader
+INFO 2026-04-30 13:19:03,579 log 20156 17368 "GET / HTTP/1.1" 200 42
+INFO 2026-04-30 14:04:56,935 autoreload 10488 20288 Watching for file changes with StatReloader
+INFO 2026-04-30 14:06:28,583 autoreload 10488 20288 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 14:06:29,393 autoreload 12052 13976 Watching for file changes with StatReloader
+INFO 2026-04-30 14:06:30,914 autoreload 12052 13976 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 14:06:31,521 autoreload 27928 28272 Watching for file changes with StatReloader
+INFO 2026-04-30 14:07:11,927 log 27928 29372 "GET /api/services/ HTTP/1.1" 200 12449
+INFO 2026-04-30 14:07:12,323 log 27928 29372 "GET /static/rest_framework/fonts/glyphicons-halflings-regular.woff2 HTTP/1.1" 200 18028
+INFO 2026-04-30 14:07:22,367 log 27928 23296 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:07:22,376 log 27928 23296 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:07:28,530 log 27928 23296 "OPTIONS /api/payments/create-order/ HTTP/1.1" 200 0
+ERROR 2026-04-30 14:07:29,429 views 27928 23296 CREATE ORDER ERROR: no such table: payments_order
+ERROR 2026-04-30 14:07:29,430 log 27928 23296 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:07:29,431 log 27928 23296 "POST /api/payments/create-order/ HTTP/1.1" 500 34
+INFO 2026-04-30 14:07:33,244 log 27928 23296 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:07:33,250 log 27928 23296 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:07:46,582 log 27928 23296 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:07:46,592 log 27928 23296 "GET /api/services/ HTTP/1.1" 200 1913
+ERROR 2026-04-30 14:07:50,220 views 27928 23296 CREATE ORDER ERROR: no such table: payments_order
+ERROR 2026-04-30 14:07:50,221 log 27928 23296 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:07:50,222 log 27928 23296 "POST /api/payments/create-order/ HTTP/1.1" 500 34
+ERROR 2026-04-30 14:08:14,044 views 27928 23296 CREATE ORDER ERROR: no such table: payments_order
+ERROR 2026-04-30 14:08:14,045 log 27928 23296 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:08:14,045 log 27928 23296 "POST /api/payments/create-order/ HTTP/1.1" 500 34
+INFO 2026-04-30 14:10:49,994 autoreload 27928 28272 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 14:10:50,561 autoreload 12684 1244 Watching for file changes with StatReloader
+INFO 2026-04-30 14:11:01,445 autoreload 12684 1244 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 14:11:01,996 autoreload 18032 28104 Watching for file changes with StatReloader
+INFO 2026-04-30 14:11:13,835 log 18032 23320 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:11:13,843 log 18032 23320 "GET /api/services/ HTTP/1.1" 200 1913
+ERROR 2026-04-30 14:11:21,515 log 18032 23320 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:11:21,516 log 18032 23320 "POST /api/payments/create-order/ HTTP/1.1" 500 41
+INFO 2026-04-30 14:12:15,809 autoreload 18032 28104 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 14:12:16,343 autoreload 2184 17320 Watching for file changes with StatReloader
+INFO 2026-04-30 14:12:21,631 log 2184 29976 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:12:21,639 log 2184 29976 "GET /api/services/ HTTP/1.1" 200 1913
+ERROR 2026-04-30 14:12:27,914 log 2184 29976 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:12:27,915 log 2184 29976 "POST /api/payments/create-order/ HTTP/1.1" 500 41
+ERROR 2026-04-30 14:15:12,877 log 2184 29976 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:15:12,878 log 2184 29976 "POST /api/payments/create-order/ HTTP/1.1" 500 41
+INFO 2026-04-30 14:15:16,480 log 2184 29976 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:15:16,491 log 2184 29976 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:21:19,317 autoreload 2184 17320 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+INFO 2026-04-30 14:21:19,902 autoreload 14652 13532 Watching for file changes with StatReloader
+INFO 2026-04-30 14:22:05,529 autoreload 14652 13532 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+INFO 2026-04-30 14:22:06,154 autoreload 18796 19460 Watching for file changes with StatReloader
+INFO 2026-04-30 14:22:14,948 autoreload 18240 13244 Watching for file changes with StatReloader
+INFO 2026-04-30 14:22:20,823 log 18240 27920 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:22:20,830 log 18240 27920 "GET /api/services/ HTTP/1.1" 200 1913
+ERROR 2026-04-30 14:22:24,369 log 18240 27920 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:22:24,372 log 18240 27920 "POST /api/payments/create-order/ HTTP/1.1" 500 41
+INFO 2026-04-30 14:26:34,282 autoreload 24332 21236 Watching for file changes with StatReloader
+INFO 2026-04-30 14:26:39,273 log 24332 8240 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:26:39,282 log 24332 8240 "GET /api/services/ HTTP/1.1" 200 1913
+ERROR 2026-04-30 14:26:47,103 log 24332 8240 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:26:47,104 log 24332 8240 "POST /api/payments/create-order/ HTTP/1.1" 500 41
+ERROR 2026-04-30 14:27:47,746 log 24332 8240 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:27:47,748 log 24332 8240 "POST /api/payments/create-order/ HTTP/1.1" 500 41
+INFO 2026-04-30 14:28:19,636 autoreload 25852 29832 Watching for file changes with StatReloader
+ERROR 2026-04-30 14:28:23,998 log 25852 14200 Internal Server Error: /api/payments/create-order/
+ERROR 2026-04-30 14:28:24,000 log 25852 14200 "POST /api/payments/create-order/ HTTP/1.1" 500 41
+INFO 2026-04-30 14:32:52,816 autoreload 9548 24252 Watching for file changes with StatReloader
+INFO 2026-04-30 14:33:05,293 log 25852 14200 "POST /api/payments/create-order/ HTTP/1.1" 200 82
+INFO 2026-04-30 14:33:11,429 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:33:11,441 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:33:19,947 log 25852 28200 "GET / HTTP/1.1" 200 42
+INFO 2026-04-30 14:33:24,783 log 25852 28200 "GET /admin/ HTTP/1.1" 200 11213
+WARNING 2026-04-30 14:33:28,194 log 25852 28200 Not Found: /api/projects/
+WARNING 2026-04-30 14:33:28,195 log 25852 28200 "GET /api/projects/ HTTP/1.1" 404 2984
+INFO 2026-04-30 14:33:38,499 log 25852 28200 "GET /admin/ HTTP/1.1" 200 11213
+INFO 2026-04-30 14:34:06,069 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:34:06,084 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:34:11,672 log 25852 14200 "POST /api/payments/create-order/ HTTP/1.1" 200 82
+INFO 2026-04-30 14:36:10,193 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:36:10,200 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:36:13,421 log 25852 14200 "POST /api/payments/create-order/ HTTP/1.1" 200 82
+INFO 2026-04-30 14:36:48,092 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:36:48,102 log 25852 14200 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:36:52,190 log 25852 14200 "POST /api/payments/create-order/ HTTP/1.1" 200 82
+INFO 2026-04-30 14:38:27,552 log 9548 19520 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:38:27,560 log 9548 19520 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:38:39,740 log 9548 19520 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:38:39,747 log 9548 19520 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:38:45,759 log 9548 19520 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:38:45,770 log 9548 19520 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:43:06,895 autoreload 9548 24252 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+INFO 2026-04-30 14:43:07,601 autoreload 28724 17164 Watching for file changes with StatReloader
+INFO 2026-04-30 14:43:27,037 autoreload 25412 7256 Watching for file changes with StatReloader
+INFO 2026-04-30 14:43:34,074 log 25412 15484 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:43:34,085 log 25412 15484 "GET /api/services/ HTTP/1.1" 200 1913
+INFO 2026-04-30 14:46:55,073 autoreload 25412 7256 C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Session data corrupted
+Session data corrupted
+Session data corrupted
+Internal Server Error: /api/payments/create-order/
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Internal Server Error: /api/payments/create-order/
+Watching for file changes with StatReloader
+Internal Server Error: /api/payments/create-order/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+Not Found: /service
+Watching for file changes with StatReloader
+Not Found: /service
+Internal Server Error: /api/payments/create-order/
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\New folder\Backend\deshvisa_backend\payments\views.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /api/payments/create-order/
+Not Found: /api/services/admin/
+Internal Server Error: /api/payments/create-order/
+Watching for file changes with StatReloader
+Internal Server Error: /api/payments/create-order/
+Watching for file changes with StatReloader
+Internal Server Error: /api/payments/create-order/
+Internal Server Error: /api/payments/create-order/
+Not Found: /static/admin/js/cancel.js
+Not Found: /static/admin/js/cancel.js
+Not Found: /static/admin/js/cancel.js
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /static/admin/img/icon-alert-dark.svg
+Not Found: /static/admin/img/icon-deletelink.svg
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create_order
+Method Not Allowed: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Method Not Allowed: /api/payments/create-order/
+Not Found: /api/payments/create-order/1
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Method Not Allowed: /api/payments/create-order/
+Method Not Allowed: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Not Found: /api/payments/create-order/
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Not Found: /static/admin/img/icon-deletelink.svg
+Not Found: /admin/jobs/job/
+Not Found: /static/admin/img/icon-deletelink.svg
+Not Found: /static/admin/js/cancel.js
+Not Found: /favicon.ico
+Not Found: /static/admin/img/icon-deletelink.svg
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\Service Provider\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\Service Provider\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\Service Provider\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\Service Provider\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\Service Provider\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\singh\OneDrive\Desktop\Service Provider\Backend\deshvisa_backend\deshvisa_backend\settings.py changed, reloading.
+Watching for file changes with StatReloader
